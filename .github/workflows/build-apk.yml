@@ -11,8 +11,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Unzip project
-        run: unzip -o VoxelCraft-source.zip -d .
+      - name: Listar arquivos na raiz (debug)
+        run: ls -la
+
+      - name: Descompactar o projeto
+        run: unzip -o *.zip -d .
+
+      - name: Listar pasta extraída (debug)
+        run: ls -la VoxelCraft
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
